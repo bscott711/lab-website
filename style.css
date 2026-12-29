@@ -138,7 +138,8 @@ figcaption b{font-weight:600}
 
 footer h2{max-width:20ch}
 footer .split{margin-top:28px;align-items:end}
-.mail{display:inline-block;margin-top:20px;font:600 clamp(1.3rem,3.4vw,2.5rem)/1.2 "Funnel Display",sans-serif;overflow-wrap:anywhere}
+.mailbox{container-type:inline-size}
+.mail{display:inline-block;margin-top:20px;font:600 clamp(1rem,3.4vw,2.5rem)/1.2 "Funnel Display",sans-serif;font-size:clamp(1rem,7cqi,2.5rem);white-space:nowrap}
 
 @media(max-width:860px){
   .split,.people,.topic{grid-template-columns:minmax(0,1fr)}
