@@ -11,7 +11,7 @@ body{margin:0;background:var(--bg);font:1.0625rem/1.55 "Funnel Sans",system-ui,s
 header,section,footer{background:var(--bg);color:var(--ink);padding:clamp(52px,7vw,96px) max(5vw,20px,calc((100vw - 1240px)/2))}
 h1,h2,h3,p,figure,ul,ol,fieldset{margin:0;padding:0}
 ul,ol{list-style:none}
-h1,h2,h3,.big{font-family:"Funnel Display","Funnel Sans",system-ui,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+h1,h2,h3{font-family:"Funnel Display","Funnel Sans",system-ui,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
 h1{font-size:clamp(2.75rem,6.2vw,5.5rem);line-height:.98}
 h2{font-size:clamp(2.1rem,4.2vw,3.5rem);max-width:17ch}
 h3{font-size:1.5rem;line-height:1.12;letter-spacing:-.015em}
@@ -76,13 +76,6 @@ output{min-width:3.2em;text-align:end;font-variant-numeric:tabular-nums}
 .back{fill:none;stroke:#0a0c10;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 mark{background:none;color:#8f005d;font-weight:600}
 .compare figcaption{margin-top:10px;font-size:.875rem;color:var(--soft)}
-.stat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:center;margin-top:clamp(40px,6vw,80px)}
-.big{font-size:clamp(6rem,17vw,14rem);line-height:.8;color:var(--link)}
-.bar{display:flex;margin-top:20px;font-weight:600;font-size:1.25rem}
-.bar span{padding:12px;background:var(--sky);color:#0a0c10}
-.bar span+span{background:var(--ink);color:var(--bg);padding-inline:10px}
-.key{display:flex;justify-content:space-between;gap:20px;margin-top:8px}
-.key p{margin:0}.key p+p{text-align:end}
 
 /* eating */
 .film{overflow-x:auto;margin:clamp(32px,5vw,56px) 0 12px}
@@ -152,11 +145,9 @@ footer .split{margin-top:28px;align-items:end}
   nav div{flex-wrap:nowrap;justify-content:space-between;gap:0 8px;width:100%;font-size:.875rem}
   nav .extra{display:none}
   nav a{white-space:nowrap}
-  .bar{font-size:.95rem}.bar span{padding:12px 6px}.bar span+span{padding-inline:0;text-align:center;font-size:.8125rem}
   .compare p{font-size:.875rem}
   .clips{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tools,.awards,.pair{grid-template-columns:minmax(0,1fr)}
   .intro p{font-size:1.1rem;margin-top:14px}
   .reel{width:760px}
-  .stat{grid-template-columns:minmax(0,1fr)}
 }
