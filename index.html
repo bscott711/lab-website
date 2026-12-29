@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scott Lab</title>
+<meta name="claude:search" content="Website for a university bioimaging lab that builds light-sheet microscopes to study immune cells. It opens on an interactive 3D illustration of a light sheet sweeping through a cell, then covers research, open-source tools, publications, people and contact.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Scott Lab at South Dakota Mines builds light-sheet microscopes, robotics and software to study how macrophages recognize and engulf other cells.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <nav aria-label="Main">
+    <a class="name" href="#top">Scott Lab</a>
+    <div>
+      <a href="#research">Research</a>
+      <a href="#tools">Tools</a>
+      <a href="#publications">Publications</a>
+      <a href="#people">People</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="stage" id="top">
+    <div class="intro">
+      <h1>We build microscopes to watch immune cells at work</h1>
+      <p>The Scott Lab studies how macrophages recognize and engulf other cells. We are part of Nanoscience &amp; Biomedical Engineering at South Dakota Mines in Rapid City.</p>
+    </div>
+    <figure>
+      <canvas id="cell" role="img" aria-label="Illustration of a macrophage wrapping around a smaller cell while a tilted sheet of blue light passes through both."></canvas>
+      <figcaption>
+        <div class="controls">
+          <button id="play" type="button">Pause</button>
+          <label for="sheet">Move the light sheet</label>
+          <input id="sheet" type="range" min="-100" max="100" value="0">
+        </div>
+        <div class="slice"><canvas id="slice" aria-hidden="true"></canvas><span>What the camera sees: one slice</span></div>
+        <p>Illustration, not data. A macrophage (green) wraps around a target cell (magenta).</p>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="main">
+<section id="research" class="band">
+  <h2>How immune cells make decisions</h2>
+  <div class="two">
+    <p class="lead">Macrophages are immune cells that engulf other cells. We want to know how physical forces and biochemical signals work together as they do it.</p>
+    <div>
+      <p>The key moments are fast, small and three-dimensional, so we build the instruments needed to see them. Our lab is centered on an oblique plane microscope (OPM) that Dr. Scott built to image living cells in 3D.</p>
+      <p>An OPM lights up the sample with a thin, tilted sheet of light. Only one slice glows at a time, and sweeping the sheet through the cell builds up a full 3D picture. The lens stays below the sample, which leaves the space above it open.</p>
+    </div>
+  </div>
+  <ul class="methods">
+    <li><h3>See</h3><p>Oblique plane and lattice light-sheet microscopy of living cells, with fluorescent biosensors.</p></li>
+    <li><h3>Handle</h3><p>Robotics and microfluidics that prepare and place cells under the microscope.</p></li>
+    <li><h3>Edit</h3><p>CRISPR genome editing, to test what individual genes do.</p></li>
+    <li><h3>Measure</h3><p>Software that turns 3D movies into numbers we can compare.</p></li>
+  </ul>
+</section>
+
+<section id="tools" class="band tint">
+  <h2>Tools you can use</h2>
+  <p class="sub">We share what we build as open source.</p>
+  <ul class="tools">
+    <li><a href="https://github.com/bscott711/opym">opym</a><p>Python package for processing OPM data, including live processing while the microscope is still recording.</p></li>
+    <li><a href="https://github.com/bscott711/chimerax-ngff">ChimeraX-NGFF</a><p>Opens OME-Zarr images in UCSF ChimeraX, from a local folder or an S3 bucket.</p></li>
+    <li><a href="https://github.com/bscott711/CRISPy">CRISPy</a><p>Autofocus plugin for pymmcore-gui that controls several ASI CRISP devices at once.</p></li>
+    <li><a href="https://github.com/bscott711/PEACH-PIT">PEACH PIT</a><p>Control system for a robotic arm that picks up and drops cells, built on the ESP32.</p></li>
+  </ul>
+</section>
+
+<section id="publications" class="band">
+  <h2>Selected publications</h2>
+  <ol class="pubs">
+    <li><b>2026</b><div><a href="https://doi.org/10.64898/2026.09.03.749235">PI(3)P signaling by VPS34 complex II orchestrates macropinocytosis</a><p>Neupane A, Wollman J, Pradhan B, et al., Scott BL, Hoppe AD, Swanson JA, Thiex NW. bioRxiv preprint.</p></div></li>
+    <li><b>2024</b><div><a href="https://doi.org/10.1016/j.bpj.2024.01.036">Antibody surface mobility amplifies FcγR signaling via Arp2/3 during phagocytosis</a><p>Jo S, Fischer BR, Cronin NM, et al., Scott BL, Hoppe AD. Biophysical Journal.</p></div></li>
+    <li><b>2021</b><div><a href="https://doi.org/10.1016/j.celrep.2021.110008">Sterols lower energetic barriers of membrane bending and fission necessary for efficient clathrin-mediated endocytosis</a><p>Anderson RH, Sochacki KA, Vuppula H, Scott BL, et al. Cell Reports.</p></div></li>
+    <li><b>2021</b><div><a href="https://doi.org/10.1038/s41467-021-25187-1">The structural dynamics of macropinosome formation and PI3-kinase-mediated sealing revealed by lattice light sheet microscopy</a><p>Quinn SE, Huang L, Kerkvliet JG, et al., Thiex NW, Scott BL. Nature Communications.</p></div></li>
+    <li><b>2018</b><div><a href="https://doi.org/10.1002/pro.3482">FRETting about the affinity of bimolecular protein-protein interactions</a><p>Lin T, Scott BL, Hoppe AD, Chakravarty S. Protein Science.</p></div></li>
+    <li><b>2018</b><div><a href="https://doi.org/10.1038/s41467-018-02818-8">Membrane bending occurs at all stages of clathrin-coat assembly and defines endocytic dynamics</a><p>Scott BL, Sochacki KA, Low-Nam ST, et al. Nature Communications.</p></div></li>
+    <li><b>2016</b><div><a href="https://doi.org/10.1371/journal.pone.0152401">Three-dimensional reconstruction of three-way FRET microscopy improves imaging of multiple protein-protein interactions</a><p>Scott BL, Hoppe AD. PLoS One.</p></div></li>
+    <li><b>2016</b><div><a href="https://doi.org/10.1186/s12865-016-0143-2">TIRF imaging of Fc gamma receptor microclusters dynamics and signaling on macrophages during frustrated phagocytosis</a><p>Lin J, Kurilova S, Scott BL, et al. BMC Immunology.</p></div></li>
+    <li><b>2015</b><div><a href="https://doi.org/10.1038/srep10270">Optimizing fluorescent protein trios for 3-Way FRET imaging of protein interactions in living cells</a><p>Scott BL, Hoppe AD. Scientific Reports.</p></div></li>
+    <li><b>2013</b><div><a href="https://doi.org/10.1371/journal.pone.0064760">N-way FRET microscopy of multiple protein-protein interactions in live cells</a><p>Hoppe AD, Scott BL, Welliver TP, Straight SW, Swanson JA. PLoS One.</p></div></li>
+  </ol>
+  <p class="source">Journal article details from PubMed.</p>
+</section>
+
+<section id="people" class="band tint">
+  <h2>Brandon Scott</h2>
+  <div class="two">
+    <p class="lead">Assistant Professor, Nanoscience &amp; Biomedical Engineering</p>
+    <div>
+      <p>Dr. Scott earned a Ph.D. in biochemistry at South Dakota State University, helping to develop FRET techniques for imaging protein interactions in living cells, and a B.S. in biochemistry and forensic chemistry at Slippery Rock University. Dr. Scott co-directs the CRISPR-IMAGE core with South Dakota State and is an alumnus of the Chan Zuckerberg Initiative Imaging Scientist program.</p>
+      <p>Courses: Molecular Cell Biology, Cell Biomechanics, and Design Applications in Biomedical Engineering.</p>
+      <p class="links"><a href="https://scholar.google.com/citations?user=FVvjRtcAAAAJ">Google Scholar</a> <a href="https://github.com/bscott711">GitHub</a> <a href="https://bsky.app/profile/minesbioimaging.bsky.social">Bluesky</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="band">
+  <div>
+    <h2>Work with us</h2>
+    <p>Students learn best by doing real research, and undergraduates here design, build and test working lab instruments. If that sounds like you, or you have a question about our tools, send an email.</p>
+    <a class="mail" href="mailto:brandon.scott@sdsmt.edu">brandon.scott@sdsmt.edu</a>
+  </div>
+  <p>Electrical Engineering and Physics 229<br>South Dakota Mines<br>501 E Saint Joseph St<br>Rapid City, SD 57701</p>
+  <small>Maintained by the Scott Lab. This is not an official South Dakota Mines website.</small>
+</footer>
+<script src="cell.js"></script>
+</body>
+</html>
