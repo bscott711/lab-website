@@ -1,7 +1,11 @@
 # Lab website
 
-A plain static site: `index.html` for the words, `style.css` for the look, `movie.js` for the movie controls. `macrophage.mp4` is Supplementary Movie 1 from Quinn et al. 2021 (https://doi.org/10.1038/s41467-021-25187-1, CC BY 4.0), with its four panels rearranged into a square. `phagocytosis.mp4` is Video 2 from the Jo et al. 2021 preprint (https://doi.org/10.1101/2021.07.12.451665, CC BY-ND 4.0): it may be resized or converted, but not cropped, relabeled or edited. There is no build step.
+A plain static site with no build step. Open `index.html` in a browser to preview it.
 
-To preview, open `index.html` in a browser.
+- `index.html`: all the words. `style.css`: the look.
+- `movie.js`: play, time slider and view buttons for both movies.
+- `microscope.js`: the light-sheet microscope model. It cuts a made-up cell shape with a tilted plane.
+- `macrophage.mp4`: Supplementary Movie 1 from Quinn et al. 2021 (https://doi.org/10.1038/s41467-021-25187-1, CC BY 4.0). Its four panels are cropped so the cell lines up, enlarged 1.5 times and set in a 2 x 2 grid. Frame n shows n x 637/90 seconds.
+- `phagocytosis.mp4`: Video 2 from the Jo et al. 2021 preprint (https://doi.org/10.1101/2021.07.12.451665, CC BY-ND 4.0). It may be resized or converted, but not cropped, labeled inside the picture or edited.
 
 This site must not use South Dakota Mines logos, colors or templates: https://brand.sdsmt.edu/web-standards/personal-websites-policy-and-guidance/
