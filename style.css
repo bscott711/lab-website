@@ -91,13 +91,16 @@ mark{background:none;color:#8f005d;font-weight:600}
 .heads h3{font-size:1.15rem;padding:0 12px 12px 0}
 
 /* microscope */
-.opm{display:grid;grid-template-columns:minmax(0,19fr) minmax(0,10fr);gap:clamp(20px,3vw,48px);align-items:end;margin-top:28px}
-.opm svg{display:block;width:100%;height:auto}
-#camera{background:#000}
-.opm figcaption{margin-top:12px;font-weight:500}
-.opm text{font:500 17px "Funnel Sans",sans-serif;fill:#0a0c10}
-.sweep{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 24px;align-items:center;margin-top:20px;font-weight:600}
-.sweep input{width:100%;height:44px;margin:0;accent-color:var(--mag)}
+.photos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px clamp(20px,3vw,40px);margin-top:clamp(32px,5vw,56px)}
+.photos figure{display:flex;flex-direction:column}
+.photos .main{grid-row:span 2}
+img{display:block;max-width:100%;height:auto}
+.photos img{width:100%;flex:1;min-height:0;object-fit:cover;aspect-ratio:16/9}
+.photos .main img{aspect-ratio:4/3}
+figcaption b{font-weight:600}
+.photos figcaption,.people figcaption{margin-top:10px;font-size:.95rem;max-width:60ch}
+.people figure{margin-top:20px}
+.people figcaption{color:var(--soft)}
 
 /* tools */
 .tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(36px,5vw,64px)}
@@ -136,7 +139,6 @@ footer .split{margin-top:28px;align-items:end}
 
 @media(max-width:860px){
   .split,.people,.topic{grid-template-columns:minmax(0,1fr)}
-  .opm text{font-size:26px}
   .tools{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:52px}
   .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:20px}
   .hero figure{grid-column:1;grid-row:auto}
@@ -148,10 +150,8 @@ footer .split{margin-top:28px;align-items:end}
   nav a{white-space:nowrap}
   .bar{font-size:.95rem}.bar span{padding:12px 6px}.bar span+span{padding-inline:0;text-align:center;font-size:.8125rem}
   .compare p{font-size:.875rem}
-  .tools,.awards,.opm{grid-template-columns:minmax(0,1fr)}
+  .tools,.awards,.photos{grid-template-columns:minmax(0,1fr)}
   .intro p{font-size:1.1rem;margin-top:14px}
   .reel{width:760px}
   .stat{grid-template-columns:minmax(0,1fr)}
-  .sweep{grid-template-columns:minmax(0,1fr)}
-  .opm text{font-size:32px}
 }

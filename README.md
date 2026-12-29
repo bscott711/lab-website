@@ -4,7 +4,7 @@ A plain static site with no build step. Open `index.html` in a browser to previe
 
 - `index.html`: all the words. `style.css`: the look.
 - `movie.js`: play, time slider and view buttons for both movies.
-- `microscope.js`: the light-sheet microscope model. It cuts a made-up cell shape with a tilted plane.
+- `opm-stage.jpg`, `pulp-bench.jpg`, `lattice.jpg`, `spiral-chip.jpg`: lab photos taken from the lab's own slide decks, resized, with camera and location data removed.
 - `macrophage.mp4`: Supplementary Movie 1 from Quinn et al. 2021 (https://doi.org/10.1038/s41467-021-25187-1, CC BY 4.0). Its four panels are cropped so the cell lines up, enlarged 1.5 times and set in a 2 x 2 grid. Frame n shows n x 637/90 seconds.
 - `phagocytosis.mp4`: Video 2 from the Jo et al. 2021 preprint (https://doi.org/10.1101/2021.07.12.451665, CC BY-ND 4.0). It may be resized or converted, but not cropped, labeled inside the picture or edited.
 

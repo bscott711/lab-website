@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Scott Lab</title>
-<meta name="claude:search" content="Website for a university bioimaging lab that studies how immune cells swallow fluid and other cells. It opens on a large 3D microscope movie of a living macrophage that you can step through and switch between surface, membrane and signal views. Below are findings, a second movie, an interactive light-sheet microscope diagram, open-source tools, papers, funders, people and contact.">
+<meta name="claude:search" content="Website for a university bioimaging lab that studies how immune cells swallow fluid and other cells. It opens on a large 3D microscope movie of a living macrophage that you can step through and switch between surface, membrane and signal views. Below are findings, a second movie, photos of the lab's home-built microscopes and robots, open-source tools, papers, funders, people and contact.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="The Scott Lab at South Dakota Mines builds light-sheet microscopes, robotics and software to watch immune cells swallow fluid and other cells in 3D.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,22 +73,6 @@
     </div>
   </div>
 
-  <figure class="compare">
-    <h3>With the signal</h3>
-    <ol>
-      <li><svg viewBox="10 -20 380 180" aria-hidden="true"><path class="cell" d="M20 150V110H150C178 110 184 80 184 22Q190 4 198 22C200 82 208 110 236 110H380V150Z"/><path class="sig" d="M191 100V26"/></svg><p>A sheet rises</p></li>
-      <li><svg viewBox="10 -20 380 180" aria-hidden="true"><path class="cell" d="M20 150V110H140C166 110 160 60 178 26C202 -14 268 -4 272 52Q266 64 258 54C252 18 212 14 198 42C186 68 190 110 218 110H380V150Z"/><path class="sig" d="M174 98C174 60 184 6 228 6C254 6 264 26 265 48"/></svg><p>It curls over</p></li>
-      <li><svg viewBox="10 -20 380 180" aria-hidden="true"><path class="cell" d="M20 150V110H150C168 110 166 88 184 82C212 74 242 82 252 98C258 108 266 110 280 110H380V150Z"/><circle class="sig" cx="214" cy="118" r="24"/><circle class="gulp" cx="214" cy="118" r="18"/></svg><p><mark>It seals into a pocket</mark></p></li>
-    </ol>
-    <h3>With the signal blocked</h3>
-    <ol>
-      <li><svg viewBox="10 -20 380 180" aria-hidden="true"><path class="cell" d="M20 150V110H150C178 110 184 80 184 22Q190 4 198 22C200 82 208 110 236 110H380V150Z"/></svg><p>A sheet rises</p></li>
-      <li><svg viewBox="10 -20 380 180" aria-hidden="true"><path class="cell" d="M20 150V110H140C166 110 160 60 178 26C202 -14 268 -4 272 52Q266 64 258 54C252 18 212 14 198 42C186 68 190 110 218 110H380V150Z"/></svg><p>It curls over</p></li>
-      <li><svg viewBox="10 -20 380 180" aria-hidden="true"><path class="cell" d="M20 150V110H140C170 110 176 100 200 100S230 110 260 110H380V150Z"/><path class="back" d="M136 34v44m-12-12 12 13 12-13M264 34v44m-12-12 12 13 12-13"/></svg><p>It slips back, no pocket</p></li>
-    </ol>
-    <figcaption>Drawings of the cell’s edge in side view. The PI3K signal is magenta.</figcaption>
-  </figure>
-
   <div class="stat">
     <p class="big">122</p>
     <div>
@@ -129,15 +113,23 @@
     <h2>We build the microscope, too</h2>
     <div>
       <p>The center of our lab is an oblique plane microscope, or OPM, built here by Dr. Scott. It lights one thin, tilted slice of the cell at a time, so the rest of the cell stays in the dark. Sweep that slice across, stack up the pictures, and you have the cell in 3D.</p>
-      <p>The light goes in and comes back through the same lens, below the sample. That leaves the space above open for robots, fluids and ordinary lab dishes.</p>
+      <p>The light goes in and comes back through one lens below the sample. That leaves the space above open, so we put a robot there.</p>
     </div>
   </div>
-  <div class="opm">
-    <figure><svg id="scope" viewBox="0 0 760 500" role="img" aria-label="A tilted sheet of light sweeps through a cell from a lens below, leaving a stack of slices that form the cell in 3D."></svg></figure>
-    <figure><svg id="camera" viewBox="0 0 400 300" role="img" aria-label="The single slice of the cell that the camera sees now."></svg><figcaption>What the camera sees: <span id="slice">slice 1 of 36</span></figcaption></figure>
+  <div class="photos">
+    <figure class="main">
+      <img src="opm-stage.jpg" width="1600" height="1200" loading="lazy" alt="A black microscope stage on an optical table. An aluminum frame holds a motorized pipette straight above the sample.">
+      <figcaption><b>The OPM stage.</b> The lens looks up from below. Above it hangs PEACH PIT, our automated dropper, which sets target cells down where the microscope is looking.</figcaption>
+    </figure>
+    <figure>
+      <img src="lattice.jpg" width="1064" height="729" loading="lazy" alt="A dense upright board of lenses, mirrors and two cameras inside a dark enclosure.">
+      <figcaption><b>Our lattice light-sheet microscope,</b> also built by hand.</figcaption>
+    </figure>
+    <figure>
+      <img src="pulp-bench.jpg" width="1200" height="900" loading="lazy" alt="Red and blue 3D-printed syringe pumps on a lab bench, joined by thin tubes to a small clear chip, beside a green control box.">
+      <figcaption><b>PEACH PULP.</b> Syringe pumps we 3D-printed push cells through a spiral chip that labels and washes them.</figcaption>
+    </figure>
   </div>
-  <label class="sweep" for="sweep"><span>Sweep the light through the cell</span><input id="sweep" type="range" min="1" max="36" value="21"></label>
-  <p class="credit">A simplified model, not to scale. The two movies above were made with an earlier technique, lattice light-sheet microscopy.</p>
 </section>
 
 <section id="tools" class="white">
@@ -231,6 +223,7 @@
       <h3>Sam Van Osdel</h3>
       <p class="role">Ph.D. student, Biomedical Engineering</p>
       <p>Sam is developing a spiral microfluidic device that labels and washes cells.</p>
+      <figure><img src="spiral-chip.jpg" width="1200" height="606" loading="lazy" alt="A clear chip on a glass slide with two spiral channels."><figcaption>Two of Sam’s spiral chips on a glass slide.</figcaption></figure>
     </article>
   </div>
 </section>
@@ -248,6 +241,5 @@
   <p class="credit">Maintained by the Scott Lab. This is not an official South Dakota Mines website.</p>
 </footer>
 <script src="movie.js"></script>
-<script src="microscope.js"></script>
 </body>
 </html>
