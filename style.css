@@ -91,14 +91,17 @@ mark{background:none;color:#8f005d;font-weight:600}
 .heads h3{font-size:1.15rem;padding:0 12px 12px 0}
 
 /* microscope */
-.photos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px clamp(20px,3vw,40px);margin-top:clamp(32px,5vw,56px)}
-.photos figure{display:flex;flex-direction:column}
-.photos .main{grid-row:span 2}
 img{display:block;max-width:100%;height:auto}
-.photos img{width:100%;flex:1;min-height:0;object-fit:cover;aspect-ratio:16/9}
-.photos .main img{aspect-ratio:4/3}
+.clips,.pair{display:grid;gap:28px clamp(20px,3vw,40px);margin-top:clamp(32px,5vw,56px);align-items:start}
+.clips{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.clips img,.clips video,.pair video,.wide img{display:block;width:100%;height:auto;background:#000}
+.clips img,.clips video{aspect-ratio:9/16;object-fit:cover}
+.wide{margin-top:clamp(28px,4vw,48px)}
+#microscope .wide{max-width:760px}
+.people .wide{margin:0 0 clamp(32px,5vw,56px)}
 figcaption b{font-weight:600}
-.photos figcaption,.people figcaption{margin-top:10px;font-size:.95rem;max-width:60ch}
+.clips figcaption,.pair figcaption,.wide figcaption,.people figcaption{margin-top:10px;font-size:.95rem;max-width:60ch}
 .people figure{margin-top:20px}
 .people figcaption{color:var(--soft)}
 
@@ -150,7 +153,8 @@ footer .split{margin-top:28px;align-items:end}
   nav a{white-space:nowrap}
   .bar{font-size:.95rem}.bar span{padding:12px 6px}.bar span+span{padding-inline:0;text-align:center;font-size:.8125rem}
   .compare p{font-size:.875rem}
-  .tools,.awards,.photos{grid-template-columns:minmax(0,1fr)}
+  .clips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tools,.awards,.pair{grid-template-columns:minmax(0,1fr)}
   .intro p{font-size:1.1rem;margin-top:14px}
   .reel{width:760px}
   .stat{grid-template-columns:minmax(0,1fr)}

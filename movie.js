@@ -64,4 +64,12 @@
   const modes = document.getElementById('modes');
   modes.addEventListener('change', e => pick(e.target.value));
   pick(modes.querySelector(':checked').value);
+
+  // Short clips loop silently while on screen, unless the visitor asked for less motion.
+  for (const clip of document.querySelectorAll('video.clip')) {
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !still.matches) clip.play().catch(() => {});
+      else clip.pause();
+    }, { threshold: .4 }).observe(clip);
+  }
 }

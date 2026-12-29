@@ -116,20 +116,24 @@
       <p>The light goes in and comes back through one lens below the sample. That leaves the space above open, so we put an automated cell dropper there.</p>
     </div>
   </div>
-  <div class="photos">
-    <figure class="main">
-      <img src="opm-stage.jpg" width="1600" height="1200" loading="lazy" alt="A black microscope stage on an optical table. An aluminum frame holds a motorized pipette straight above the sample.">
-      <figcaption><b>The OPM stage.</b> The lens looks up from below. Above it hangs PEACH PIT, our automated dropper, which sets target cells down where the microscope is looking.</figcaption>
+  <div class="clips">
+    <figure>
+      <video class="clip" src="opm-cell.mp4" poster="opm-cell.jpg" width="576" height="1104" muted loop playsinline controls preload="none" aria-label="A bright cell with a long tail. Round ruffles open and close along its edge."></video>
+      <figcaption><b>A living cell on our OPM.</b> Watch the ruffles open and close along its edge.</figcaption>
     </figure>
     <figure>
-      <img src="lattice.jpg" width="1064" height="729" loading="lazy" alt="A dense upright board of lenses, mirrors and two cameras inside a dark enclosure.">
-      <figcaption><b>Our lattice light-sheet microscope,</b> also built by hand.</figcaption>
+      <img src="pit-frame.jpg" width="1200" height="1600" loading="lazy" alt="An aluminum frame on an optical table holds a motorized pipette straight above a black microscope stage. A green control box sits in front.">
+      <figcaption><b>PEACH PIT,</b> our automated dropper, stands over the microscope stage.</figcaption>
     </figure>
     <figure>
-      <img src="pulp-bench.jpg" width="1200" height="900" loading="lazy" alt="Red and blue 3D-printed syringe pumps on a lab bench, joined by thin tubes to a small clear chip, beside a green control box.">
-      <figcaption><b>PEACH PULP.</b> Syringe pumps we 3D-printed push cells through a spiral chip that labels and washes them.</figcaption>
+      <video class="clip" src="peach-pit.mp4" poster="peach-pit.jpg" width="576" height="1024" muted loop playsinline controls preload="none" aria-label="A pipette tip picks up blue liquid, moves over a round sample dish, lowers and leaves a drop in the middle."></video>
+      <figcaption><b>The first prototype at work.</b> A senior design team built it with us. Here it places a test drop in the sample dish.</figcaption>
     </figure>
   </div>
+  <figure class="wide">
+    <img src="pit-targets.jpg" width="1600" height="850" loading="lazy" alt="Two microscope views side by side, each with small targets sitting inside the lit circle.">
+    <figcaption><b>Why we built it.</b> Landing a target in the microscope’s view went from 1 try in 20 to 10 in a row, at the touch of a button.</figcaption>
+  </figure>
 </section>
 
 <section id="tools" class="white">
@@ -143,6 +147,16 @@
     <li><h3>Build the volume</h3><p>A Python package turns tilted slices into 3D images, even while the microscope is still recording.</p><a href="https://github.com/bscott711/opym">opym</a></li>
     <li><h3>Look inside</h3><p>A plugin opens huge OME-Zarr images in UCSF ChimeraX, from a folder or straight from the cloud.</p><a href="https://github.com/bscott711/chimerax-ngff">ChimeraX-NGFF</a></li>
   </ol>
+  <div class="pair">
+    <figure>
+      <video class="clip" src="naparym-live.mp4" poster="naparym-live.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Screen recording. Progress bars fill as the microscope records two colors, then a green and magenta cell appears in 3D."></video>
+      <figcaption><b>naparym-live.</b> Each 3D volume is on screen about 0.8 seconds after the microscope records its last slice. In that time the data makes a 1,000 mile round trip to our server.</figcaption>
+    </figure>
+    <figure>
+      <video class="clip" src="opym-dashboard.mp4" poster="opym-dashboard.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Screen recording of a grid of small cell movies, each with buttons to keep or reject it."></video>
+      <figcaption><b>opym-dashboard.</b> It plays a preview of every recording so we can sort good data from bad, and opens any of them as a 3D movie.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section id="papers" class="white">
@@ -211,6 +225,10 @@
 
 <section id="people" class="white">
   <h2>People</h2>
+  <figure class="wide">
+    <img src="lab-2024.jpg" width="1600" height="1067" loading="lazy" alt="Five lab members stand smiling behind an optical table that holds a microscope in a black enclosure.">
+    <figcaption>The lab in December 2024, behind one of our microscopes.</figcaption>
+  </figure>
   <div class="people">
     <article>
       <h3>Brandon Scott</h3>
@@ -224,6 +242,7 @@
       <p class="role">Ph.D. student, Biomedical Engineering</p>
       <p>Sam is developing a spiral microfluidic device that labels and washes cells.</p>
       <figure><img src="spiral-chip.jpg" width="1200" height="606" loading="lazy" alt="A clear chip on a glass slide with two spiral channels."><figcaption>Two of Sam’s spiral chips on a glass slide.</figcaption></figure>
+      <figure><img src="pumps-team.jpg" width="1200" height="1600" loading="lazy" alt="Two people in gloves lean over a row of blue syringe pumps beside a microscope."><figcaption>Sam and students setting up the syringe pumps that push cells through the chip.</figcaption></figure>
     </article>
   </div>
 </section>
