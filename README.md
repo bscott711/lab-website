@@ -1,6 +1,6 @@
 # Lab website
 
-A plain static site: `index.html` for the words, `style.css` for the look, `cell.js` for the moving illustration. There is no build step.
+A plain static site: `index.html` for the words, `style.css` for the look, `movie.js` for the movie controls. `macrophage.mp4` is Supplementary Movie 1 from Quinn et al. 2021 (https://doi.org/10.1038/s41467-021-25187-1, CC BY 4.0), with its four panels rearranged into a square. There is no build step.
 
 To preview, open `index.html` in a browser.
 
