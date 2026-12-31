@@ -16,4 +16,4 @@ This site must not use South Dakota Mines logos, colors or templates: https://br
 
 ## Meme in the drinking section
 
-`meme-no.jpg` and `meme-yes.jpg` are the two panels of a well-known meme, cut from a slide of Brandon's. They are someone else's copyrighted pictures of a real person: decide whether to keep them before the site goes public. `ruffles.mp4` is a movie from Quinn et al. 2021 (CC BY 4.0) that Brandon supplied, with its black border cropped; `ruffles.jpg` is its first frame. The textbook drawing beside the top panel is drawn in the page's own code.
+`meme-no.jpg` and `meme-yes.jpg` are the two panels of a well-known meme, cut from a slide of Brandon's. They are someone else's copyrighted pictures of a real person: decide whether to keep them before the site goes public. `ruffles.mp4` is a movie from Quinn et al. 2021 (CC BY 4.0) that Brandon supplied, with its black border cropped; `ruffles.jpg` is its first frame. `textbook.png` is a cartoon cut from the same slide; its original source is not recorded, so find and credit it (or check its license) before the site goes public.
