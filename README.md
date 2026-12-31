@@ -13,3 +13,7 @@ This site must not use South Dakota Mines logos, colors or templates: https://br
 ## Clips and photos from the lab's Bluesky posts
 
 `opm-cell.mp4`, `peach-pit.mp4`, `naparym-live.mp4`, `opym-dashboard.mp4`, `pit-frame.jpg`, `pit-targets.jpg`, `lab-2024.jpg` and `pumps-team.jpg` come from posts on the lab's own Bluesky account (minesbioimaging.bsky.social). They were resized, re-encoded without sound, and saved without metadata. Captions follow what the posts say.
+
+## Meme in the drinking section
+
+`meme-no.jpg` and `meme-yes.jpg` are the two panels of a well-known meme, cut from a slide of Brandon's. They are someone else's copyrighted pictures of a real person: decide whether to keep them before the site goes public. `ruffles.jpg` is a still Brandon supplied, to be replaced by the movie it comes from. The textbook drawing beside the top panel is drawn in the page's own code.
